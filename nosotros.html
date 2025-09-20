@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros - Restaurante Montreal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #b32222;
+      color: white;
+    }
+
+    header {
+      background: #111;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .contenedor {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      margin-top: 20px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #dd2476;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .about-text p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .equipo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #2c2c2c;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 5px 0;
+      font-size: 18px;
+      color: #ff512f;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      background: #111;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Restaurante Montreal</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <h2>Sobre Nosotros</h2>
+    <div class="about">
+      <img src="montreal.jpg" alt="Restaurante">
+      <div class="about-text">
+        <p>
+          En <strong>Restaurante Montreal</strong> Más que un espacio, Montreal es una experiencia sensorial donde convergen la gastronomía, la tradición y la innovación. Un destino que invita a descubrir momentos cuidadosamente curados en un ambiente moderno y vibrante, con una oferta gastronómica única.
+        </p>
+        <p>
+          Desde 2010, nos hemos dedicado a brindar a nuestros clientes los mejores ingredientes frescos, un servicio excepcional y un espacio diseñado para disfrutar en compañía.
+      </div>
+    </div>
+
+
+
+  <footer>
+    © 2025 Restaurante Montreal - Todos los derechos reservados
+  </footer>
+</body>
+</html>
